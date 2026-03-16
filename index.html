@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zestifet Social Media App</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        header { background: #007BFF; color: white; padding: 10px; }
+        .container { padding: 20px; }
+        .login, .signup, .feed, .reels, .profile, .settings { display: none; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Zestifet</h1>
+    </header>
+    <div class="container">
+        <div id="login" class="login">
+            <h2>Login</h2>
+            <input type="text" id="loginUsername" placeholder="Username">
+            <input type="password" id="loginPassword" placeholder="Password">
+            <button onclick="login()">Login</button>
+        </div>
+        <div id="signup" class="signup">
+            <h2>Sign Up</h2>
+            <input type="text" id="signupUsername" placeholder="Username">
+            <input type="password" id="signupPassword" placeholder="Password">
+            <button onclick="signup()">Sign Up</button>
+        </div>
+        <div id="feed" class="feed">
+            <h2>Feed</h2>
+            <div id="posts"></div>
+        </div>
+        <div id="reels" class="reels">
+            <h2>Reels</h2>
+            <div id="reelsContent"></div>
+        </div>
+        <div id="profile" class="profile">
+            <h2>Profile</h2>
+            <p id="profileName"></p>
+            <button onclick="editProfile()">Edit Profile</button>
+        </div>
+        <div id="settings" class="settings">
+            <h2>Settings</h2>
+            <button onclick="logout()">Logout</button>
+        </div>
+    </div>
+    <script>
+        function login() {
+            // Add login functionality here
+        }
+        function signup() {
+            // Add signup functionality here
+        }
+        function logout() {
+            // Add logout functionality here
+        }
+        function editProfile() {
+            // Add edit profile functionality here
+        }
+        // Additional functionality and feature implementations 
+    </script>
+</body>
+</html>
